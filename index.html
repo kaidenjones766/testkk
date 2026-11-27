@@ -1,0 +1,74 @@
+<div class="calculator-column">
+            <div class="calculator-wrapper">
+                <!-- Your 10-digit calculator code goes here -->
+                <div class="calculator">
+                    <!-- Calculator content -->
+                    <div itemscope="" itemtype="https://schema.org/SoftwareApplication">
+                        <link itemprop="applicationCategory" href="https://schema.org/WebApplication">
+                        <meta itemprop="operatingSystem" content="Browser required with JavaScript support">
+                        <link itemprop="url" href="https://www.theonlinecalculator.com/">
+                        <header>
+                            <h1 itemprop="name" class="heading">Basic Calculator</h1>
+                        </header>
+                        <div id="table">
+                            <div id="row">
+                                <div id="calculatorWrap">
+                                    <form action="javascript:void(0);" id="calculator" name="calculator">
+                                        <div>
+                                            <label for="display" class="hidden">display only</label>
+                                            <input type="text" class="window" name="display" id="display" value=" " aria-label="answer display">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button" name="memory_clearButton" value="mc" onclick="memory_clear()" title="Clear the memory.">
+                                            <input type="button" class="button" name="memory_recallButton" value="mr" onclick="memory_recall()" title="MR Recall the value stored in memory and display it">
+                                            <input type="button" class="button" name="memory_minusButton" value="m-" onclick="memory_minus()" title="Subtract the displayed value from the memory.">
+                                            <input type="button" class="button" name="memory_plusButton" value="m+" onclick="memory_plus()" title="Add the displayed value to the memory.">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button" name="clearButton" value="AC" onclick="display_clear()" title="CE is Clear Entry; AC is Clear All; Press once to clear current entry, press twice to clear all.">
+                                            <input type="button" class="button" name="root2" value="√x" onclick="func('squareroot')" title="Calculate the square root of the displayed value.">
+                                            <input type="button" class="button" name="percentButton" value="%" onclick="func('percent')" title="Enter displayed value as a percentage and convert to its decimal equivalent.">
+                                            <input type="button" class="button operator" name="divide" value="÷" onclick="enterOperator('/')" title="Divide (press /)">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button number" name="seven" value="7" onclick="enterValue('7')">
+                                            <input type="button" class="button number" name="eight" value="8" onclick="enterValue('8')">
+                                            <input type="button" class="button number" name="nine" value="9" onclick="enterValue('9')">
+                                            <input type="button" class="button operator" name="multiply" value="×" onclick="enterOperator('*')" title="Multiply (press ×)">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button number" name="four" value="4" onclick="enterValue('4')">
+                                            <input type="button" class="button number" name="five" value="5" onclick="enterValue('5')">
+                                            <input type="button" class="button number" name="six" value="6" onclick="enterValue('6')">
+                                            <input type="button" class="button operator" name="subtract" value="−" onclick="enterOperator('-')" title="Subtract (press -)">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button number" name="one" value="1" onclick="enterValue('1')">
+                                            <input type="button" class="button number" name="two" value="2" onclick="enterValue('2')">
+                                            <input type="button" class="button number" name="three" value="3" onclick="enterValue('3')">
+                                            <input type="button" class="button operator" name="add" value="+" onclick="enterOperator('+')" title="Add (press +)">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button number" name="zero" value="0" onclick="enterValue('0')">
+                                            <input type="button" class="button number" name="decimal" value="." onclick="enterValue('.')">
+                                            <input type="button" class="button number" name="negateButton" value="+/-" onclick="func('negate')" title="Negate the displayed value">
+                                            <input type="button" class="button operator" name="calculate" value="=" onclick="enterOperator('=')" title="Execute calculation (press =)">
+                                        </div>
+                                        <div>
+                                            <input type="button" class="button" name="negateButton" value="π" onclick="func('pi')" title="Display the value of Pi">
+                                            <input type="button" class="button" name="negateButton" value="x²" onclick="func('square')" title="Square the displayed value">
+                                            <input type="button" class="button" name="zero" value="R2" onclick="func('r2')" title="Round display to 2 decimal places">
+                                            <input type="button" class="button" name="decimal" value="R0" onclick="func('r0')" title="Round display to 0 decimal places">
+                                        </div>
+                                        <input type="hidden" name="memory" value="0">
+                                    </form>
+                                    <div id="titleSmall" class="alignRight">©
+                                        <a href="https://www.calculatorsoup.com/" target="_blank"><span class="calculator">Calculator</span>&nbsp;<span class="soup">Soup</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
